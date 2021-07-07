@@ -5,11 +5,15 @@ ELM stands for Embedded Linux Mezzanine, which is a small device based on Ultras
 This manual includes the ZYNQ-DDR interface testing steps from HW configuration to SDK project building and actual testing on ELM. The DDR tests have to be done by a software program that already exists. The testing software should write various data patterns into the memory and then read back, thus we can check if the signal conditions of the PS-DDR interface are good enough or not. The DDR4 memory on the board is MT40A1G16KNR-075:E is the main RAM for the CPU having a total range of 4GB.
 
 ## Requirements
-  ··* Vivado Design Suite (V2019.1) + SDK installed
-  ··* Board connected to the system with JTAG and USB-UART connection
+  - Vivado Design Suite (V2019.1) + SDK installed
+  - Board connected to the system with JTAG and USB-UART connection
 
 ## Launching Vivado
-###Steps to launch vivado on madorsky-d2
+### Steps to launch vivado on madorsky-d2
+-	run this script, shown relative to the home directory:
+
+``` ~/bin/viv191.sh  ```
+
 
 ## Hardware (HW) configuration in Vivado-
 ### 1.PS-DDR interface in vivado
