@@ -22,7 +22,7 @@ The HW configuration is done using Vivado Design Automation and IP integrator fo
 1 After launching the Vivado, There are 2 options available to run the Tcl script
 1. Using the Tcl console - Highlighted in Red below
 
-`IMAGE`
+	[[/images/1.png]
 	
   Run the following commands:-
 
