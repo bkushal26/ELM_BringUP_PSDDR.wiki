@@ -33,6 +33,8 @@ Here, the Tcl file is sourced by using GUI instead of using the command line.
        ` IMAGE`
 Both approaches do the same job.
 
+Incase you wish to launch via terminal use- `vivado -source ./tcl/psddr.tcl`
+
 The TCL script does the following tasks-
 -	Checks if the script is running the correct version (2020.1 or 2019.1).
 -	Creates the new Vivado project at the current working directory (where the Tcl is sourced) with the device as- xczu4cg-sfvc784-1-e
