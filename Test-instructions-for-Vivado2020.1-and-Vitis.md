@@ -95,8 +95,8 @@ The TCL script does the following tasks-
 
 ***
 
-1. Launch Vivado
-2. Verify the Run configurations
-3. Connect to the serial port 
-4. `Run` the Application (psDDR)
+1. Launch Vivado project in `myProj` directory. and then launch Vitis. or directly launch Vitis from the relative installation directory.
+2. Verify the Run configurations.
+3. Connect to the serial port. 
+4. `Run` the Application (psDDR).
 
