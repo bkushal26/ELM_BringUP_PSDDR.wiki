@@ -94,3 +94,9 @@ The TCL script does the following tasks-
 ## Use existing project from the git repo-
 
 ***
+
+1. Launch Vivado
+2. Verify the Run configurations
+3. Connect to the serial port 
+4. `Run` the Application (psDDR)
+
