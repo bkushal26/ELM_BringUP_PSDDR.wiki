@@ -53,41 +53,39 @@ The TCL script does the following tasks-
 ## Vitis 
 
 1.  After XSA is exported, go to `Tools-> Launch Vitis IDE`. Select the project workspace in your local project directory. Once the Vitis IED is launched, select `Create Application Project->Create a new platform from hardware (XSA)` and browse the XSA file from the local project directory and click `next`.
-        `IMAGE-platformProj.jpg`
+
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/PlatformProj.jpg)
+
+
 2. In the next window, (New Application Project) specify the application project name and select the target processor for the application project, for example, `psu_cortex53_0` and click `next`
 
-3. The next window `Domain`, verify the settings as- 
+3. The next window `Domain`, verify the settings as-
 
-        `IMAGE- domain.jpg`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/domain.jpg) 
+
 
 4.The next window would show the example templates available from Xilinx. The application template used for this testing is  ‘**ZYNQ DRAM tests**’. Click Finish.
 
 5. Select the application in the `Explorer` window and right click and `Build project`. Wait till the project builds. Now, select the application in the `Explorer` window, locate the green button `Run` tab, and select `Run Configuration`.
 
-       `IMAGE-runConfig-1.jpg`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/runConfig1.jpg)
 
 6. In the Run configuration window, double click, Single Application Debug (GDB), and follow the settings in the `Target Setup` window. and Click `Apply` and then `close`.
 
-        `IMAGE-runConfig-2.jpg`
-
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/runConfig2Updated.jpg)
+       
 7. Before hitting ‘Run’, make sure the JTAG and USB-UART connection is done on the board and the board is powered ON.
 8. Verify the USB port by command- `dmesg | grep ttyUSB`. 
 9. Open up a terminal/xterm and do- `screen /dev/ttyUSBx 115200`.
-
-       `IMAGE`
-
 10. Now, hit the `Run` button. A pop-up window named `Run-As` would appear, select Launch on Hardware (Single Application Debug(GDB)).
-      
-     ` IMAGE`
+11. If the run is successful, the below window would appear on the serial console.
 
-10. If the run is successful, the below window would appear on the serial console.
-
-     `  IMAGE- help window`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/10.jpg)
 
 11. The DDR test application is an interactive test, where the user can test the DDR for various memory ranges by selecting the appropriate command shown above.
 12. The total range to which we can test is 4GB. So press `‘8’` and hit <Enter>, it will start testing the selected range (4GB) with 15 different data patterns, starting from the logical address ‘0x0000000000000000’.
 
-     ` IMAGE`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/11.jpg)
 
 13. In the ‘src’ tab, a document named ‘ZYNQMP_DRAM_DIAGNOSTICS_TEST.doc’ would be available, which briefs about the test patterns being used.
 
