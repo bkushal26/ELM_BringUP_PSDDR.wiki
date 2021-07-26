@@ -28,8 +28,7 @@ The HW configuration is done using Vivado Design Automation and IP integrator fo
 1.2. In Vivado GUI, Use option Tools-> Run Tcl Script
 Here, the Tcl file is sourced by using GUI instead of using the command line.
 
-       ` IMAGE`
-
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/Run_Tcl_script.jpg)
 
 The TCL script does the following tasks-
 -	Checks if the script is running the correct version (2019.1).
@@ -49,34 +48,34 @@ The TCL script does the following tasks-
 ## Xilinx’s Software Development Kit (SDK)
 
 1. Once the SDK is launched, in the project explorer tab, select the `ps_block_wrapper_hw_platform_0` and `File->New->Application Project`. In the new project window, give the project name, and follow the settings below and click next.
-        `IMAGE`
+
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/NewProjectWinSDK.jpg)
+
 2. Next window would show the example templates available from Xilinx. The application template used for this testing is  ‘**ZYNQ DRAM tests**’. Click Finish.
 
-        `IMAGE`
-3. SDK adds this project to the Project Explorer window with its required BSP automatically generated. Once added, SDK automatically builds the project. Wait till the ‘Build Finished’ message prints on the console. Once Project is built successfully, select the application in the Project Explorer window, locate the green button ‘Run’ tab, and select ‘Run Configuration’.
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/SDKtemplateWin.jpg)
 
-       `IMAGE`
-4. In the Run configuration window, double click, Xilinx C/C++ Application (GDB).
+3. SDK adds this project to the Project Explorer window with its required BSP automatically generated. Once added, SDK automatically builds the project. Wait till the ‘Build Finished’ message prints on the console. Once Project is built successfully, select the application in the Project Explorer window, locate the green button `Run` tab, and select `Run Configuration`.
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/SDKrun1.jpg)
 
-        `IMAGE`
-5. Then select the GDB Debugger using Debug_testDDR.elf on local and follow the settings from the figure below and Click ‘Apply’
+4. In the Run configuration window, double click, Xilinx C/C++ Application (GDB).Then select the GDB Debugger using Debug_testDDR.elf on local and follow the settings from the figure below and Click ‘Apply’
 
-       ` IMAGE`
-6. Before hitting ‘Run’, make sure the JTAG and USB-UART connection is done on the board and the board is powered ON.
-7. Verify the USB port by command- `dmesg | grep ttyUSB`. 
-8. Open up a terminal/xterm and do- `screen /dev/ttyUSBx 115200`.
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/RunConfig2.jpg)
+       
+5. Before hitting ‘Run’, make sure the JTAG and USB-UART connection is done on the board and the board is powered ON.
+6. Verify the USB port by command- `dmesg | grep ttyUSB`. 
+7. Open up a terminal/xterm and do- `screen /dev/ttyUSBx 115200`.
+8. Now, hit the ‘Run’ button in the SDK. A pop-up window named ‘Run-As’ would appear, select Launch on Hardware (GDB).
 
-       `IMAGE`
-9. Now, hit the ‘Run’ button in the SDK. A pop-up window named ‘Run-As’ would appear, select Launch on Hardware (GDB).
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/RunAs.jpg)
 
-      ` IMAGE`
-10. If the run is successful, the below window would appear on the serial console.
+9. If the run is successful, the below window would appear on the serial console.
 
-     `  IMAGE`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/10.jpg)
 
-11. The DDR test application is an interactive test, where the user can test the DDR for various memory ranges by selecting the appropriate command shown above.
-12. The total range to which we can test is 4GB. So press `‘8’` and hit <Enter>, it will start testing the selected range (4GB) with 15 different data patterns, starting from the logical address ‘0x0000000000000000’.
+10. The DDR test application is an interactive test, where the user can test the DDR for various memory ranges by selecting the appropriate command shown above.
+11. The total range to which we can test is 4GB. So press `‘8’` and hit <Enter>, it will start testing the selected range (4GB) with 15 different data patterns, starting from the logical address ‘0x0000000000000000’.
 
-     ` IMAGE`
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/11.jpg)
 
-13. In the ‘src’ tab, a document named ‘ZYNQMP_DRAM_DIAGNOSTICS_TEST.doc’ would be available, which briefs about the test patterns being used.
+12. In the ‘src’ tab, a document named ‘ZYNQMP_DRAM_DIAGNOSTICS_TEST.doc’ would be available, which briefs about the test patterns being used.
