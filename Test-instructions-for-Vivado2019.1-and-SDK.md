@@ -14,8 +14,9 @@ This Wiki page is for Vivado 2019.1 and SDK
 ### PS-DDR interface in vivado
 The HW configuration is done using Vivado Design Automation and IP integrator for simplicity. To automate the process of HW configuration, a Tcl script is developed.
 #### Running the TCL script-
-1 After launching the Vivado, There are 2 options available to run the Tcl script
-1. Using the Tcl console - Highlighted in Red below
+1 After launching the Vivado, There are 2 options available to run the Tcl script. Both approaches do the same job, so you can use either one.
+
+1.1 Using the Tcl console - Highlighted in Red below
 
 ![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/1.jpg)
 	
@@ -24,11 +25,11 @@ The HW configuration is done using Vivado Design Automation and IP integrator fo
 ```> cd <your project dir> ``` \
 ```> source psddr.tcl      ```
  
-2. In Vivado GUI, Use option Tools-> Run Tcl Script
+1.2. In Vivado GUI, Use option Tools-> Run Tcl Script
 Here, the Tcl file is sourced by using GUI instead of using the command line.
 
        ` IMAGE`
-Both approaches do the same job.
+
 
 The TCL script does the following tasks-
 -	Checks if the script is running the correct version (2019.1).
