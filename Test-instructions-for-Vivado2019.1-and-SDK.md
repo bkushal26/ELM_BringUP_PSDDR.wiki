@@ -1,4 +1,7 @@
 This Wiki page is for Vivado 2019.1 and SDK
+
+# Getting Started
+
 ## Requirements
   - Vivado Design Suite (V2019.1) + SDK installed
   - Board connected to the system with JTAG and USB-UART connection
@@ -12,7 +15,7 @@ This Wiki page is for Vivado 2019.1 and SDK
 
 ## Hardware (HW) configuration in Vivado-
 ### PS-DDR interface in vivado
-The HW configuration is done using Vivado Design Automation and IP integrator for simplicity. To automate the process of HW configuration, a Tcl script is developed.
+The HW configuration is done using Vivado Design Automation and IP integrator for simplicity. To automate the process of HW configuration, a Tcl script is developed. However, users can use the existing project, instructions for which can be found here
 #### Running the TCL script-
 1 After launching the Vivado, There are 2 options available to run the Tcl script. Both approaches do the same job, so you can use either one.
 
@@ -44,6 +47,14 @@ The TCL script does the following tasks-
 -	Generates the Output products
 -	Export the hardware files to SDK
 -	Launch the Xilinx's Software Development Kit (SDK)
+
+### Use existing Project:-
+User can use existing project for further developement
+1. ```cd myproj```
+2. Launch Vivado
+3. Lunch XSDK from Vivado: ```File``` -> ```Launch SDK``` (accept defaults, click OK).
+4. Follow the Run configuration settings given in manual
+
 
 ## Xilinx’s Software Development Kit (SDK)
 
