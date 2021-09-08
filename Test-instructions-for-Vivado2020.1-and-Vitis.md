@@ -1,36 +1,47 @@
+# Getting started:-
+After the repo has been cloned,
+*  `cd ELM_BringUP_PSDDR`
+* Verify the branch by doing- `git branch`. This option should say you are in the main branch.
+
 ## Requirements
   - Vivado Design Suite (V2020.1) + Vitis installed
   - Board connected to the system with JTAG and USB-UART connection
 
-## Launching Vivado
-### Steps to launch Vivado on madorsky-d2
+## Hardware (HW) configuration in Vivado-
+There are 2 options available here-
+
+* Create project from the scratch- Use the Tcl file to configure ZYNQ in Vivado and export XSA in Vitis and test DDR.
+* Use existing Vivado project- Ready to test version 
+
+### Creating Project from scratch:-
+
+#### PS-DDR interface in vivado
+The HW configuration is done using Vivado Design Automation and IP integrator for simplicity. To automate the process of HW configuration, a Tcl script is developed.
+
+### Launching Vivado
+#### Steps to launch Vivado on madorsky-d2
 -	run this script, shown relative to the home directory:
 
 ``` ~/bin/viv201.sh  ```
 
-## Creating Project from scratch:-
 
-***
 
-### Hardware (HW) configuration in Vivado-
-#### PS-DDR interface in vivado
-The HW configuration is done using Vivado Design Automation and IP integrator for simplicity. To automate the process of HW configuration, a Tcl script is developed.
-##### Running the TCL script-
-1 After launching the Vivado, There are 2 options available to run the Tcl script
+#### Running the TCL script-
+1. After launching the Vivado, There are 2 options available to run the Tcl script
 1.1 Using the Tcl console - Highlighted in Red below
-```
-IMAGE goes here
-```
 
-  Run the following commands:-
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/Viv201Window1.png)
 
-```> cd <your project dir> ``` \
+> Run the following commands:-
+(make sure you are in the ELM_BringUP_PSDDR directory)
+
+```> cd tcl ``` \
 ```> source psddr.tcl      ```
  
 1.2. In Vivado GUI, Use option Tools-> Run Tcl Script
 Here, the Tcl file is sourced by using GUI instead of using the command line.
+![](https://github.com/bkushal26/ELM_BringUP_PSDDR/blob/main/wiki_images/Viv201Window2.png)
 
-       ` IMAGE`
 Both approaches do the same job.
 
 Incase you wish to launch via terminal use- `vivado -source ./tcl/psddr.tcl`
