@@ -112,7 +112,9 @@ The TCL script does the following tasks-
 > vivado project_1.xpr &  #launch Vivado 2020.1
 > tools->Launch Vitis IDE
 ```
-2. Once the Vitis is launch, select the workspace as the directory to which the repository is cloned. Then verify the Run configurations.
-3. Connect to the serial port. 
-4. `Run` the Application (psDDR).
+2. Once the Vitis is launch, select the workspace as the directory to which the repository is cloned.
+` directory/to/repo/cloned/ELM_BringUP_PSDDR`
+3. Then verify the Run configurations.
+4. Connect to the serial port. 
+5. `Run` the Application (psDDR).
 
